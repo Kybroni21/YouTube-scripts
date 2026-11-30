@@ -28,3 +28,6 @@
 {"ts": "2026-11-30T08:31:28+00:00", "action": "feedback", "msg": "on number 3 can we make the laughing emoji look like the one on iphone", "feedback": "F07"}
 {"ts": "2026-11-30T08:32:11+00:00", "action": "feedback-done", "msg": "F07: one-off: applies to this chat scene; emoji drawn as an original glossy face, shown large without a bubble like iOS"}
 {"ts": "2026-11-30T08:34:15+00:00", "action": "feedback", "msg": "that one doesn't look like the iPhone one too", "feedback": "F08"}
+{"ts": "2026-11-30T08:35:41+00:00", "action": "feedback", "msg": "use this (user-supplied iPhone laughing emoji image)", "feedback": "F09"}
+{"ts": "2026-11-30T08:36:03+00:00", "action": "feedback-done", "msg": "F09: one-off: user supplied the iPhone 😂 image for scene 3 (kept out of git; rights are the user's call, warned)"}
+{"ts": "2026-11-30T08:36:03+00:00", "action": "feedback", "msg": "use this (user-supplied iPhone 👀 eyes emoji image; image did not arrive as a file)", "feedback": "F10"}
