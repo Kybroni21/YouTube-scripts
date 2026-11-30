@@ -1,0 +1,19 @@
+# director project
+.env
+*.env
+cache/
+logs/*.log
+.DS_Store
+__pycache__/
+
+# reference frames are study material only (third-party video), never published
+edit/ref/*.jpg
+edit/ref/*.png
+edit/ref/*.mp4
+# generated from the licensed Director skill library; not for sharing
+edit/lessons.md
+# renders and media
+preview/
+final/
+*.mp4
+*.wav

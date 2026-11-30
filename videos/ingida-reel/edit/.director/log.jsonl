@@ -1,0 +1,6 @@
+{"ts": "2026-11-30T07:41:42+00:00", "action": "init", "msg": "project initialised (motion)", "files": ["edit/", "edit/.director/", "edit/ref/", "cache/", "preview/", "final/", "logs/", ".gitignore", "edit/.director/state.json", "edit/.director/style.lock.json"]}
+{"ts": "2026-11-30T07:41:42+00:00", "action": "lessons-recalled", "msg": "0 lessons + 0 profile rules + 181 shipped house rules -> edit/lessons.md"}
+{"ts": "2026-11-30T07:45:11+00:00", "action": "note", "msg": "Sound: text + music, no voiceover", "reason": "user choice 2026-11-30"}
+{"ts": "2026-11-30T07:45:11+00:00", "action": "note", "msg": "Visuals: code-built only, no AI humans/images, no brand-guide photos", "reason": "user choice + brief"}
+{"ts": "2026-11-30T07:45:11+00:00", "action": "note", "msg": "Fonts: free matches (DM Sans + free serif), logo traced from brand guide", "reason": "user choice; TT Drugs/Architype Bayer-Type not available"}
+{"ts": "2026-11-30T07:45:11+00:00", "action": "note", "msg": "Script: user points to INGIDA_Habesha_Ketero_Claude_Video_Prompt.pdf (on their Mac, not uploaded yet)", "reason": "waiting for upload"}
