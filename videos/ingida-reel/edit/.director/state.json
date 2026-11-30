@@ -57,7 +57,7 @@
  },
  "todo": [],
  "next": null,
- "updated": "2026-11-30T08:36:03+00:00",
+ "updated": "2026-11-30T08:38:34+00:00",
  "feedback": [
   {
    "id": "F01",
@@ -164,6 +164,16 @@
    "said": "use this (user-supplied iPhone 👀 eyes emoji image; image did not arrive as a file)",
    "on": null,
    "status": "open"
+  },
+  {
+   "id": "F11",
+   "at": "2026-11-30T08:38:01+00:00",
+   "said": "user-supplied iPhone ☕ image for scene 6",
+   "on": null,
+   "status": "done",
+   "lessons": [],
+   "one_off": "user-supplied iPhone ☕ in scene 6 bubble (kept out of git)",
+   "done_at": "2026-11-30T08:38:34+00:00"
   }
  ]
 }
