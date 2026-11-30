@@ -57,7 +57,7 @@
  },
  "todo": [],
  "next": null,
- "updated": "2026-11-30T08:38:34+00:00",
+ "updated": "2026-11-30T08:40:39+00:00",
  "feedback": [
   {
    "id": "F01",
@@ -174,6 +174,16 @@
    "lessons": [],
    "one_off": "user-supplied iPhone ☕ in scene 6 bubble (kept out of git)",
    "done_at": "2026-11-30T08:38:34+00:00"
+  },
+  {
+   "id": "F12",
+   "at": "2026-11-30T08:39:58+00:00",
+   "said": "user-supplied iPhone 👀 image for scene 3 bubble",
+   "on": null,
+   "status": "done",
+   "lessons": [],
+   "one_off": "user-supplied iPhone 👀 in scene 3 bubble (kept out of git)",
+   "done_at": "2026-11-30T08:40:39+00:00"
   }
  ]
 }

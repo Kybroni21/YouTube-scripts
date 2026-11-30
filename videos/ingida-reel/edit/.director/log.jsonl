@@ -33,3 +33,5 @@
 {"ts": "2026-11-30T08:36:03+00:00", "action": "feedback", "msg": "use this (user-supplied iPhone 👀 eyes emoji image; image did not arrive as a file)", "feedback": "F10"}
 {"ts": "2026-11-30T08:38:01+00:00", "action": "feedback", "msg": "user-supplied iPhone ☕ image for scene 6", "feedback": "F11"}
 {"ts": "2026-11-30T08:38:34+00:00", "action": "feedback-done", "msg": "F11: one-off: user-supplied iPhone ☕ in scene 6 bubble (kept out of git)"}
+{"ts": "2026-11-30T08:39:58+00:00", "action": "feedback", "msg": "user-supplied iPhone 👀 image for scene 3 bubble", "feedback": "F12"}
+{"ts": "2026-11-30T08:40:39+00:00", "action": "feedback-done", "msg": "F12: one-off: user-supplied iPhone 👀 in scene 3 bubble (kept out of git)"}
