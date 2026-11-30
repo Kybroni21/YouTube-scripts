@@ -57,7 +57,7 @@
  },
  "todo": [],
  "next": null,
- "updated": "2026-11-30T08:32:11+00:00",
+ "updated": "2026-11-30T08:34:15+00:00",
  "feedback": [
   {
    "id": "F01",
@@ -140,6 +140,13 @@
    "lessons": [],
    "one_off": "applies to this chat scene; emoji drawn as an original glossy face, shown large without a bubble like iOS",
    "done_at": "2026-11-30T08:32:11+00:00"
+  },
+  {
+   "id": "F08",
+   "at": "2026-11-30T08:34:15+00:00",
+   "said": "that one doesn't look like the iPhone one too",
+   "on": null,
+   "status": "open"
   }
  ]
 }
