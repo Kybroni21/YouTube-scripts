@@ -57,7 +57,7 @@
  },
  "todo": [],
  "next": null,
- "updated": "2026-11-30T08:18:09+00:00",
+ "updated": "2026-11-30T08:32:11+00:00",
  "feedback": [
   {
    "id": "F01",
@@ -130,6 +130,16 @@
    ],
    "one_off": null,
    "done_at": "2026-11-30T08:18:09+00:00"
+  },
+  {
+   "id": "F07",
+   "at": "2026-11-30T08:31:28+00:00",
+   "said": "on number 3 can we make the laughing emoji look like the one on iphone",
+   "on": null,
+   "status": "done",
+   "lessons": [],
+   "one_off": "applies to this chat scene; emoji drawn as an original glossy face, shown large without a bubble like iOS",
+   "done_at": "2026-11-30T08:32:11+00:00"
   }
  ]
 }

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Original tears-of-joy face drawn in code: glossy, warm-gradient style (not a copy of any vendor emoji) -->
+  <defs>
+    <radialGradient id="face" cx="42%" cy="34%" r="70%">
+      <stop offset="0" stop-color="#FFF08A"/>
+      <stop offset=".55" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#F5A623"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="38%" cy="22%" r="40%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FE0FF"/>
+      <stop offset="1" stop-color="#2F9BF0"/>
+    </linearGradient>
+    <linearGradient id="mouth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A2B12"/>
+      <stop offset="1" stop-color="#3A1A0A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="104" r="82" fill="url(#face)"/>
+  <circle cx="100" cy="104" r="82" fill="url(#shine)"/>
+  <!-- squeezed laughing eyes -->
+  <path d="M52 86 q16 -16 32 0" fill="none" stroke="#5A2B12" stroke-width="9" stroke-linecap="round"/>
+  <path d="M116 86 q16 -16 32 0" fill="none" stroke="#5A2B12" stroke-width="9" stroke-linecap="round"/>
+  <!-- brows -->
+  <path d="M50 66 q14 -10 30 -4" fill="none" stroke="#B5651D" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M150 66 q-14 -10 -30 -4" fill="none" stroke="#B5651D" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <!-- wide open laughing mouth -->
+  <path d="M46 112 Q100 104 154 112 Q150 170 100 172 Q50 170 46 112 Z" fill="url(#mouth)"/>
+  <path d="M52 113 Q100 106 148 113 L146 124 Q100 118 54 124 Z" fill="#fff"/>
+  <path d="M70 160 Q100 140 130 160 Q118 170 100 171 Q82 170 70 160 Z" fill="#E8506A"/>
+  <!-- tears streaming out -->
+  <path d="M40 88 C18 92 6 112 10 130 C14 146 34 146 40 132 C46 118 44 104 40 88 Z" fill="url(#tear)"/>
+  <path d="M160 88 C182 92 194 112 190 130 C186 146 166 146 160 132 C154 118 156 104 160 88 Z" fill="url(#tear)"/>
+  <ellipse cx="20" cy="118" rx="4" ry="8" fill="#fff" opacity=".7"/>
+  <ellipse cx="180" cy="118" rx="4" ry="8" fill="#fff" opacity=".7"/>
+</svg>

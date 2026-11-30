@@ -25,3 +25,5 @@
 {"ts": "2026-11-30T08:18:09+00:00", "action": "feedback-done", "msg": "F06: L0001"}
 {"ts": "2026-11-30T08:19:07+00:00", "action": "note", "msg": "VO picks: body = take1 0.00-26.20 s (ends after 'Redeem across it.'), ending = ending_final1 ('Ingidda' spelling)", "reason": "user: 'ok its fine let it be' (accepted pronunciation; no take named, defaulted to take 1 / final 1)"}
 {"ts": "2026-11-30T08:22:39+00:00", "action": "note", "msg": "Storyboard v1 built: edit/storyboard/storyboard.html (9 scenes, rendered stills, VO placed on 60 s timeline)", "reason": "script approved, VO picked"}
+{"ts": "2026-11-30T08:31:28+00:00", "action": "feedback", "msg": "on number 3 can we make the laughing emoji look like the one on iphone", "feedback": "F07"}
+{"ts": "2026-11-30T08:32:11+00:00", "action": "feedback-done", "msg": "F07: one-off: applies to this chat scene; emoji drawn as an original glossy face, shown large without a bubble like iOS"}
