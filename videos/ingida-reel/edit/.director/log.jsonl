@@ -14,3 +14,4 @@
 {"ts": "2026-11-30T08:08:51+00:00", "action": "lesson", "msg": "learned L0001: ingida is pronounced in-guh-dah (hard G as in 'grades', short vowel after G), never 'in-GEE-da'. In TTS scripts write it as 'Inguhdah' (and 'inguhdah dot com') and keep the on-screen spelling 'ingida'.", "lesson": "L0001"}
 {"ts": "2026-11-30T08:09:40+00:00", "action": "feedback", "msg": "not ingudhaa in g da", "feedback": "F02"}
 {"ts": "2026-11-30T08:10:40+00:00", "action": "feedback", "msg": "take out the guh so ingida not inguhdah", "feedback": "F03"}
+{"ts": "2026-11-30T08:15:25+00:00", "action": "feedback", "msg": "no now make it one word", "feedback": "F04"}
