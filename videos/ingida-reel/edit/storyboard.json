@@ -1,0 +1,114 @@
+{
+ "title": "ingida Habesha Ketero",
+ "duration": 60,
+ "scenes": [
+  {
+   "id": "S01",
+   "title": "The invite",
+   "start": 0,
+   "end": 7,
+   "picture": "White world. The phone rises into frame already moving. Hana's chat types in: የት ነሽ? → meeting → ተጋበዝ. The Cafe in 4 Kilo link card drops in, then a ❤️ pops on it.",
+   "motion": "Slow push-in on the phone (easeInOut). Bubbles land 3 frames apart with a soft spring (1-3 % overshoot).",
+   "vo": "It starts with an invite.",
+   "transition_out": "Camera dives into the link card: its navy header grows past the frame edges and becomes the next scene's background, then wipes to white.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Invite your people."
+  },
+  {
+   "id": "S02",
+   "title": "Getting there",
+   "start": 7,
+   "end": 14,
+   "picture": "The 'Rush Hour Fare Boost' notification slides down. The taxi icon draws itself. 200 ETB counts up, then the arrow, then 10+ PTS counts up in cream.",
+   "motion": "Numbers count with an ease-out; the arrow draws left to right on the word 'earns'.",
+   "vo": "On the way there, even your ride earns points.",
+   "transition_out": "The notification pill keeps moving down and lands inside the phone as Hana's chat comes back (morph, same pill).",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Every ride earns."
+  },
+  {
+   "id": "S03",
+   "title": "A little delay",
+   "start": 14,
+   "end": 19,
+   "picture": "Back in the chat: እንግዳ አትቀበይም? 👀, Hana answers with a big iPhone-style laughing face (no bubble), a small '!' reaction pops. The 'Fresh Produce: 50 points' notification drops in.",
+   "motion": "Short pause on the joke (0.4 s), then the notification springs in.",
+   "vo": "Running late? Your points are already working.",
+   "transition_out": "A tap ripple on the notification. Camera zooms through it into the produce scene.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Running late?"
+  },
+  {
+   "id": "S04",
+   "title": "Redeem your points",
+   "start": 19,
+   "end": 26,
+   "picture": "Six drawn produce tiles (no photos). Tomatoes, Avocado and Mango get ticked one by one (20+15+15 = 50 pts). 'Redeem 50 points' bar fills, the tick lands.",
+   "motion": "Each tick lands on a beat of the music; the bar fills left to right with a satisfying click.",
+   "vo": "Spend them on fresh produce, right in the app.",
+   "transition_out": "The navy Redeem bar grows upward and becomes the wallet card of the next scene.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Redeem your points."
+  },
+  {
+   "id": "S05",
+   "title": "Your wallet",
+   "start": 26,
+   "end": 32,
+   "picture": "Wallet card: balance, 320 PTS, tier. The activity list fills in: Fresh Produce −50, Rush hour taxi +10, Cafe in 4 Kilo +23, Weekend event (coming soon).",
+   "motion": "Camera glides down the card into the list; rows stagger in 3 frames apart.",
+   "vo": "Your balance, your points, your history. One wallet.",
+   "transition_out": "Swipe left in the direction the camera is already moving, into the café.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "One wallet."
+  },
+  {
+   "id": "S06",
+   "title": "Order her macchiato",
+   "start": 32,
+   "end": 39,
+   "picture": "Bubble 'Order me a macchiato ☕'. The Cafe in 4 Kilo menu card, Macchiato 60 ETB, Order. While waiting: Park entry, DJ nights, Salon booking cards slide past, each tagged COMING SOON.",
+   "motion": "Cards scroll sideways in one continuous drift (no stops).",
+   "vo": "Order ahead at the café. And soon, book parks, events and salons too.",
+   "transition_out": "The last card tips down and becomes the paper bill landing on the table.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "A whole city, rewarded."
+  },
+  {
+   "id": "S07",
+   "title": "The bill",
+   "start": 39,
+   "end": 47,
+   "picture": "Navy table. The paper bill (1,150 ETB incl. VAT) drops with a little bounce. The phone scans its QR, 'Paid with Telebirr 1,150 ETB', then '+23 PTS'. PAY → EARN → REDEEM types across.",
+   "motion": "Bill drop: fall with ease-in, 2 % bounce. Points counter rolls 0 → 23.",
+   "vo": "When the bill comes, scan, pay, and earn.",
+   "transition_out": "The three words fly apart and become nodes of the network.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Dinner? The wallet pays."
+  },
+  {
+   "id": "S08",
+   "title": "The network",
+   "start": 47,
+   "end": 52,
+   "picture": "Brand icons Dine, Stay, Shop, Explore, Events connect around the ingida logo. No merchant names.",
+   "motion": "Lines draw out from the centre; the whole web slowly rotates.",
+   "vo": "Earn across the network. Redeem across it.",
+   "transition_out": "Fast push into the centre logo.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Earn across the city. Redeem across it."
+  },
+  {
+   "id": "S09",
+   "title": "Showcase + end",
+   "start": 52,
+   "end": 60,
+   "picture": "Quick montage (0.5 s each) of the wallet, produce, bill and network moments with YOUR EVERYDAY. MORE REWARDING. / PAY. EARN. EXPERIENCE. Ends on white: ingida logo, 'Your everyday. More rewarding.', Join the waitlist · ingida.com/join.",
+   "motion": "Montage on the beat; then everything settles on the logo with a slow drift (never fully still).",
+   "vo": "Ingida. Your everyday, more rewarding. Join the waitlist at ingida.com/join.",
+   "transition_out": "End card holds 2 s.",
+   "sound": "music bed + UI sfx",
+   "onscreen_text": "Join the waitlist · ingida.com/join"
+  }
+ ]
+}

@@ -35,3 +35,4 @@
 {"ts": "2026-11-30T08:38:34+00:00", "action": "feedback-done", "msg": "F11: one-off: user-supplied iPhone ☕ in scene 6 bubble (kept out of git)"}
 {"ts": "2026-11-30T08:39:58+00:00", "action": "feedback", "msg": "user-supplied iPhone 👀 image for scene 3 bubble", "feedback": "F12"}
 {"ts": "2026-11-30T08:40:39+00:00", "action": "feedback-done", "msg": "F12: one-off: user-supplied iPhone 👀 in scene 3 bubble (kept out of git)"}
+{"ts": "2026-11-30T08:42:03+00:00", "action": "approve", "msg": "storyboard: user: 'storybord approved' (storyboard v5, edit/storyboard/storyboard.html)", "gate": "storyboard", "files": ["edit/storyboard.json"], "sha256": "f5812a778eb76fc66a707fe9fbda1bd9d997c831383c87efde64a47b0863310f"}
