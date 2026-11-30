@@ -71,7 +71,7 @@
  },
  "todo": [],
  "next": null,
- "updated": "2026-11-30T08:42:03+00:00",
+ "updated": "2026-11-30T08:48:13+00:00",
  "feedback": [
   {
    "id": "F01",
@@ -160,7 +160,12 @@
    "at": "2026-11-30T08:34:15+00:00",
    "said": "that one doesn't look like the iPhone one too",
    "on": null,
-   "status": "open"
+   "status": "done",
+   "lessons": [
+    "L0002"
+   ],
+   "one_off": null,
+   "done_at": "2026-11-30T08:48:12+00:00"
   },
   {
    "id": "F09",
@@ -177,7 +182,10 @@
    "at": "2026-11-30T08:36:03+00:00",
    "said": "use this (user-supplied iPhone 👀 eyes emoji image; image did not arrive as a file)",
    "on": null,
-   "status": "open"
+   "status": "done",
+   "lessons": [],
+   "one_off": "superseded: the eyes image arrived later as a file (F12)",
+   "done_at": "2026-11-30T08:48:13+00:00"
   },
   {
    "id": "F11",

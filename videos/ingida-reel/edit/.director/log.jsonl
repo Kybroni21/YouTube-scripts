@@ -36,3 +36,9 @@
 {"ts": "2026-11-30T08:39:58+00:00", "action": "feedback", "msg": "user-supplied iPhone 👀 image for scene 3 bubble", "feedback": "F12"}
 {"ts": "2026-11-30T08:40:39+00:00", "action": "feedback-done", "msg": "F12: one-off: user-supplied iPhone 👀 in scene 3 bubble (kept out of git)"}
 {"ts": "2026-11-30T08:42:03+00:00", "action": "approve", "msg": "storyboard: user: 'storybord approved' (storyboard v5, edit/storyboard/storyboard.html)", "gate": "storyboard", "files": ["edit/storyboard.json"], "sha256": "f5812a778eb76fc66a707fe9fbda1bd9d997c831383c87efde64a47b0863310f"}
+{"ts": "2026-11-30T08:46:08+00:00", "action": "note", "msg": "Music generated: 2 versions eleven_music_v2_5, 60 s, 1800 credits (edit/music/music_a.mp3, music_b.mp3)", "reason": "user: 'yes make the music'"}
+{"ts": "2026-11-30T08:48:12+00:00", "action": "lesson", "msg": "learned L0002: For ingida chat scenes, emoji must look like iPhone (Apple) emoji. Drawn or other-vendor look-alikes (own SVG, Microsoft Fluent 3D) were rejected. Use the iPhone emoji images the user supplies (kept out of git; rights are the user's call) and show a lone emoji large without a bubble, as iMessage does.", "lesson": "L0002"}
+{"ts": "2026-11-30T08:48:12+00:00", "action": "feedback-done", "msg": "F08: L0002"}
+{"ts": "2026-11-30T08:48:13+00:00", "action": "feedback-done", "msg": "F10: one-off: superseded: the eyes image arrived later as a file (F12)"}
+{"ts": "2026-11-30T08:48:13+00:00", "action": "new-preview", "msg": "preview/v01"}
+{"ts": "2026-11-30T08:53:43+00:00", "action": "note", "msg": "Rough cut v01: preview/v01/ingida_rough_music_a.mp4 + _b.mp4 (540x960, 30 fps, -14 LUFS). Director preview.py gate not run (needs opencv/scipy, not installed); own frame-diff check: remaining holds only in montage text beats (52.9-55.0) and end card (58.2-59.3), intended.", "reason": "rough cut for timing review"}
