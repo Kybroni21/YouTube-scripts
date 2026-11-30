@@ -1,0 +1,242 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Serif;src:url(node_modules/@fontsource/lora/files/lora-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Serif;src:url(node_modules/@fontsource/lora/files/lora-latin-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:Serif;src:url(node_modules/@fontsource/lora/files/lora-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Eth;src:url(node_modules/@fontsource/noto-sans-ethiopic/files/noto-sans-ethiopic-ethiopic-600-normal.woff2);font-weight:600}
+:root{--navy:#112542;--ivory:#F6F4F0;--cream:#B3A578;--brass:#977D26;--sand:#D7CDB8;--sage:#859559;--bronze:#8A5200;--ink:#112542;--mute:#6B778A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
+body{font-family:DM,'Noto Color Emoji',sans-serif;color:var(--ink)}
+.stage{position:absolute;inset:0;display:none}
+.stage.on{display:block}
+.logo{display:block;background:currentColor;-webkit-mask:url(logo_mask.png) center/contain no-repeat;mask:url(logo_mask.png) center/contain no-repeat;aspect-ratio:2828/952}
+.eth{font-family:Eth,DM,sans-serif;font-weight:600}
+.serif{font-family:Serif,serif}
+.it{font-style:italic;color:var(--cream)}
+.cap{position:absolute;left:96px;right:96px;font-family:Serif;font-size:88px;line-height:1.05;letter-spacing:-1px}
+.sub{position:absolute;left:96px;right:96px;font-size:34px;color:var(--mute);letter-spacing:.2px}
+.kicker{font-size:24px;letter-spacing:7px;text-transform:uppercase;font-weight:500;color:var(--cream)}
+/* phone */
+.phone{position:absolute;width:640px;height:1300px;border-radius:92px;background:var(--navy);padding:16px;box-shadow:0 60px 120px rgba(17,37,66,.22),0 8px 24px rgba(17,37,66,.12)}
+.screen{position:relative;width:100%;height:100%;border-radius:78px;background:var(--ivory);overflow:hidden}
+.island{position:absolute;top:26px;left:50%;transform:translateX(-50%);width:190px;height:54px;border-radius:30px;background:var(--navy)}
+.chathead{position:absolute;top:110px;left:0;right:0;height:120px;display:flex;align-items:center;gap:22px;padding:0 40px;border-bottom:1px solid #e7e1d6}
+.av{width:74px;height:74px;border-radius:50%;background:#E9DFC6;color:var(--navy);display:grid;place-items:center;font-family:Serif;font-size:36px}
+.nm{font-size:34px;font-weight:700}.online{font-size:22px;color:var(--sage)}
+.msgs{position:absolute;top:250px;left:34px;right:34px;display:flex;flex-direction:column;gap:22px}
+.b{max-width:430px;padding:22px 30px;border-radius:34px;font-size:36px;line-height:1.2}
+.in{align-self:flex-start;background:#fff;border:1px solid #ece6db}
+.out{align-self:flex-end;background:var(--navy);color:#fff}
+.react{position:absolute;width:62px;height:62px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.card{background:#fff;border-radius:30px;overflow:hidden;border:1px solid #ece6db;box-shadow:0 18px 40px rgba(17,37,66,.10)}
+.notif{position:absolute;left:28px;right:28px;border-radius:34px;background:rgba(255,255,255,.96);box-shadow:0 20px 50px rgba(17,37,66,.18);padding:24px 28px;display:flex;gap:22px;align-items:center}
+.nic{width:72px;height:72px;border-radius:20px;background:var(--navy);display:grid;place-items:center;flex:none}
+.nt{font-size:22px;letter-spacing:4px;color:var(--cream);font-weight:500}
+.nb{font-size:30px;font-weight:700;margin-top:4px}
+svg.i{stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pill{display:inline-block;padding:10px 22px;border-radius:40px;font-size:22px;letter-spacing:3px;font-weight:500}
+.big{font-family:DM;font-weight:700;letter-spacing:-3px}
+.row{display:flex;align-items:center}
+.tag{position:absolute;top:40px;left:40px;font-size:20px;letter-spacing:4px;color:#b8b0a0}
+</style></head>
+<body>
+
+<!-- ICON DEFS (brand-style line icons) -->
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <symbol id="dine" viewBox="0 0 48 48"><path d="M12 6v14a4 4 0 0 0 8 0V6M16 6v36M32 42V6c-6 2-7 10-7 16h7"/></symbol>
+  <symbol id="stay" viewBox="0 0 48 48"><path d="M6 36V20a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v16M6 30h36M6 36v4M42 36v4M12 22h10v8M26 22h10v8"/></symbol>
+  <symbol id="shop" viewBox="0 0 48 48"><path d="M8 18h32l-4 22H12zM16 18l8-10 8 10M18 26v8M24 26v8M30 26v8"/></symbol>
+  <symbol id="explore" viewBox="0 0 48 48"><path d="M24 44V22M24 22c-8-10-16-6-18 0 6-2 12-2 18 0zM24 22c8-10 16-6 18 0-6-2-12-2-18 0zM24 22c-2-8 2-14 6-16-1 6-3 11-6 16z"/></symbol>
+  <symbol id="events" viewBox="0 0 48 48"><path d="M6 14h36v6a4 4 0 0 0 0 8v6H6v-6a4 4 0 0 0 0-8zM24 16v4M24 24v2M24 30v2"/></symbol>
+  <symbol id="taxi" viewBox="0 0 48 48"><path d="M8 30v-6l5-10h22l5 10v6zM8 30v6h6v-6M34 30v6h6v-6M14 24h20M19 8h10l2 6H17z"/><circle cx="15" cy="27" r="1.5"/><circle cx="33" cy="27" r="1.5"/></symbol>
+  <symbol id="leaf" viewBox="0 0 48 48"><path d="M10 38C10 18 24 8 40 8c0 16-10 30-30 30zM10 38l16-16"/></symbol>
+  <symbol id="cup" viewBox="0 0 48 48"><path d="M8 18h26v10a12 12 0 0 1-24 0zM34 20h3a5 5 0 0 1 0 10h-4M16 6c-2 3 2 5 0 8M24 6c-2 3 2 5 0 8"/></symbol>
+  <symbol id="qr" viewBox="0 0 48 48"><path d="M6 6h14v14H6zM28 6h14v14H28zM6 28h14v14H6zM11 11h4v4h-4zM33 11h4v4h-4zM11 33h4v4h-4zM28 28h6v6h-6zM36 36h6v6h-6zM36 28h6M28 40h4"/></symbol>
+  <symbol id="check" viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></symbol>
+ </defs>
+</svg>
+
+<!-- 1 THE INVITE -->
+<section class="stage" id="s1">
+ <div class="phone" style="left:220px;top:250px"><div class="screen">
+  <div class="island"></div>
+  <div class="chathead"><div style="font-size:40px;color:var(--navy)">‹</div><div class="av">H</div><div><div class="nm">Hana</div><div class="online">● online</div></div></div>
+  <div class="msgs">
+   <div class="b in eth">የት ነሽ?</div>
+   <div class="b out">meeting</div>
+   <div class="b in eth">ተጋበዝ</div>
+   <div class="card" style="width:470px;position:relative">
+    <div style="height:190px;background:var(--navy);padding:26px 30px;color:#fff;position:relative">
+      <div class="kicker" style="font-size:18px">INGIDA PLACE</div>
+      <div class="serif" style="font-size:46px;margin-top:14px">Cafe in 4 Kilo</div>
+      <div style="position:absolute;right:26px;top:24px;color:var(--cream)"><svg class="i" width="56" height="56"><use href="#cup"/></svg></div>
+    </div>
+    <div style="padding:22px 30px"><div style="font-size:26px">Coffee · Brunch · 4 Kilo</div><div style="font-size:22px;color:var(--mute);margin-top:6px">ingida.com/join</div></div>
+   </div>
+  </div>
+  <div class="react" style="left:470px;top:815px;color:#d23b3b">❤️</div>
+ </div></div>
+ <div class="cap" style="top:1640px;text-align:center">Invite your <span class="it">people.</span></div>
+</section>
+
+<!-- 2 GETTING THERE -->
+<section class="stage" id="s2" style="background:#fff">
+ <div class="notif" style="left:150px;right:150px;top:230px">
+  <div class="nic" style="color:var(--cream)"><svg class="i" width="46" height="46"><use href="#taxi"/></svg></div>
+  <div><div class="nt">RUSH HOUR FARE BOOST</div><div class="nb">Earn 10+ points on your taxi fare</div></div>
+ </div>
+ <div style="position:absolute;top:640px;left:0;right:0;text-align:center">
+  <div style="color:var(--navy);display:inline-block"><svg class="i" width="190" height="190" style="stroke-width:2"><use href="#taxi"/></svg></div>
+ </div>
+ <div class="row" style="position:absolute;top:930px;left:0;right:0;justify-content:center;gap:60px">
+  <div style="text-align:center"><div class="kicker" style="color:var(--mute)">YOU PAY</div><div class="big" style="font-size:150px">200<span style="font-size:56px;letter-spacing:0"> ETB</span></div></div>
+  <div style="font-size:90px;color:var(--cream)">→</div>
+  <div style="text-align:center"><div class="kicker">YOU EARN</div><div class="big" style="font-size:150px;color:var(--cream)">10+<span style="font-size:56px;letter-spacing:0"> PTS</span></div></div>
+ </div>
+ <div class="cap" style="top:1500px;text-align:center">Every ride <span class="it">earns.</span></div>
+ <div class="sub" style="top:1620px;text-align:center">Points on your everyday spend.</div>
+</section>
+
+<!-- 3 A LITTLE DELAY -->
+<section class="stage" id="s3">
+ <div class="phone" style="left:220px;top:250px"><div class="screen">
+  <div class="island"></div>
+  <div class="chathead"><div style="font-size:40px">‹</div><div class="av">H</div><div><div class="nm">Hana</div><div class="online">● online</div></div></div>
+  <div class="msgs" style="top:330px">
+   <div class="b out eth" style="max-width:520px">እንግዳ አትቀበይም? 👀</div>
+   <div class="b in" style="font-size:80px;padding:14px 26px">😂</div>
+  </div>
+  <div class="react" style="left:170px;top:560px;font-size:34px;font-weight:700;color:var(--navy)">!</div>
+  <div class="notif" style="top:840px">
+   <div class="nic" style="background:var(--sage);color:#fff"><svg class="i" width="44" height="44"><use href="#leaf"/></svg></div>
+   <div><div class="nt">INGIDA · NOW</div><div class="nb">Fresh Produce: 50 points</div><div style="font-size:24px;color:var(--mute)">Tap to redeem</div></div>
+  </div>
+ </div></div>
+ <div class="cap" style="top:1640px;text-align:center">Running <span class="it">late?</span></div>
+</section>
+
+<!-- 4 REDEEM -->
+<section class="stage" id="s4" style="background:var(--ivory)">
+ <div style="position:absolute;top:200px;left:96px" class="kicker">FRESH PRODUCE · REWARD</div>
+ <div class="cap" style="top:250px">Redeem your <span class="it">points.</span></div>
+ <div id="grid" style="position:absolute;top:520px;left:96px;right:96px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px"></div>
+ <div style="position:absolute;left:96px;right:96px;top:1430px;height:150px;border-radius:80px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 60px">
+  <div><div style="font-size:24px;letter-spacing:4px;color:var(--cream)">3 ITEMS</div><div style="font-size:40px;font-weight:700">Redeem 50 points</div></div>
+  <div style="width:86px;height:86px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--navy)"><svg class="i" width="52" height="52" style="stroke-width:4"><use href="#check"/></svg></div>
+ </div>
+ <div class="sub" style="top:1650px;text-align:center">Points you earn, spent on what you need.</div>
+</section>
+
+<!-- 5 WALLET -->
+<section class="stage" id="s5" style="background:#fff">
+ <div style="position:absolute;top:180px;left:96px;right:96px;height:560px;border-radius:48px;background:var(--navy);color:#fff;padding:56px 60px;overflow:hidden">
+  <div class="row" style="justify-content:space-between"><span class="logo" style="width:240px;color:#fff"></span><span class="kicker" style="font-size:20px">YOUR WALLET</span></div>
+  <div style="margin-top:70px;font-size:26px;letter-spacing:4px;color:#aeb8c8">BALANCE</div>
+  <div class="big" style="font-size:120px;margin-top:6px">2,450<span style="font-size:48px;letter-spacing:0;color:#aeb8c8"> ETB</span></div>
+  <div class="row" style="gap:16px;margin-top:30px">
+   <span class="pill" style="background:rgba(179,165,120,.18);color:var(--cream)">320 PTS</span>
+   <span class="pill" style="background:rgba(255,255,255,.08);color:#fff">GOLD TIER</span>
+  </div>
+ </div>
+ <div style="position:absolute;top:820px;left:96px;right:96px">
+  <div class="kicker" style="color:var(--mute)">ACTIVITY</div>
+  <div id="tx" style="margin-top:20px"></div>
+ </div>
+ <div class="cap" style="top:1560px">One <span class="it">wallet.</span></div>
+ <div class="sub" style="top:1680px">Balance, points and history in one place.</div>
+</section>
+
+<!-- 6 MACCHIATO -->
+<section class="stage" id="s6" style="background:var(--ivory)">
+ <div class="b out" style="position:absolute;top:150px;right:96px;font-size:40px">Order me a macchiato ☕</div>
+ <div class="card" style="position:absolute;top:330px;left:96px;right:96px;padding:44px 50px">
+  <div class="row" style="justify-content:space-between"><div><div class="kicker" style="font-size:20px">CAFE IN 4 KILO</div><div class="serif" style="font-size:56px;margin-top:8px">Macchiato</div><div style="font-size:26px;color:var(--mute)">Espresso, a splash of milk</div></div>
+  <div style="color:var(--navy)"><svg class="i" width="120" height="120" style="stroke-width:2"><use href="#cup"/></svg></div></div>
+  <div class="row" style="justify-content:space-between;margin-top:36px"><div class="big" style="font-size:64px;letter-spacing:-1px">60 ETB</div><div class="pill" style="background:var(--navy);color:#fff;font-size:28px;padding:18px 44px">Order</div></div>
+ </div>
+ <div style="position:absolute;top:860px;left:96px" class="kicker">WHILE YOU WAIT</div>
+ <div id="life" style="position:absolute;top:920px;left:96px;display:flex;gap:28px"></div>
+ <div class="cap" style="top:1560px">A whole city, <span class="it">rewarded.</span></div>
+ <div class="sub" style="top:1680px">Bookings and experiences, coming soon.</div>
+</section>
+
+<!-- 7 THE BILL -->
+<section class="stage" id="s7" style="background:var(--navy)">
+ <div style="position:absolute;top:170px;left:120px;width:430px;height:720px;background:#FBFAF6;transform:rotate(-6deg);box-shadow:0 40px 80px rgba(0,0,0,.35);padding:46px 40px;font-family:'DM';color:#333">
+  <div style="text-align:center;font-family:Serif;font-size:34px">Cafe in 4 Kilo</div>
+  <div style="text-align:center;font-size:18px;color:#888;letter-spacing:3px;margin-top:6px">RECEIPT</div>
+  <div style="border-top:2px dashed #ccc;margin:26px 0"></div>
+  <div style="font-size:24px;line-height:2">Macchiato ×2<span style="float:right">120</span><br>Firfir<span style="float:right">380</span><br>Avocado juice ×2<span style="float:right">300</span><br>Pastries<span style="float:right">200</span></div>
+  <div style="border-top:2px dashed #ccc;margin:20px 0"></div>
+  <div style="font-size:24px;line-height:1.8">VAT 15%<span style="float:right">150</span></div>
+  <div style="font-size:34px;font-weight:700;margin-top:10px">Total<span style="float:right">1,150 ETB</span></div>
+  <div style="margin:30px auto 0;width:120px;color:#112542"><svg class="i" width="120" height="120" style="stroke-width:2.4"><use href="#qr"/></svg></div>
+ </div>
+ <div class="phone" style="left:560px;top:420px;width:420px;height:860px;border-radius:64px;padding:12px;background:#0b1830"><div class="screen" style="border-radius:54px;background:#fff">
+  <div style="position:absolute;top:120px;left:0;right:0;text-align:center"><div style="width:120px;height:120px;border-radius:50%;background:var(--sage);display:inline-grid;place-items:center;color:#fff"><svg class="i" width="70" height="70" style="stroke-width:4"><use href="#check"/></svg></div></div>
+  <div style="position:absolute;top:290px;left:0;right:0;text-align:center"><div class="kicker" style="font-size:18px;color:var(--mute)">PAID WITH TELEBIRR</div><div class="big" style="font-size:72px;margin-top:10px;letter-spacing:-1px">1,150 ETB</div></div>
+  <div style="position:absolute;top:470px;left:40px;right:40px;border-radius:28px;background:var(--ivory);padding:26px;text-align:center"><div class="kicker" style="font-size:18px">YOU EARNED</div><div class="big" style="font-size:66px;color:var(--brass);letter-spacing:-1px">+23 PTS</div></div>
+ </div></div>
+ <div class="row" style="position:absolute;top:1430px;left:0;right:0;justify-content:center;gap:34px;color:#fff;font-weight:700;font-size:56px;letter-spacing:6px">
+  <span>PAY</span><span style="color:var(--cream)">→</span><span>EARN</span><span style="color:var(--cream)">→</span><span>REDEEM</span>
+ </div>
+ <div class="cap" style="top:1580px;text-align:center;color:#fff">Dinner? The wallet <span class="it">pays.</span></div>
+</section>
+
+<!-- 8 NETWORK -->
+<section class="stage" id="s8" style="background:#fff">
+ <svg width="1080" height="1300" style="position:absolute;top:260px;left:0" id="net"></svg>
+ <div class="cap" style="top:1560px;text-align:center">Earn across the city.<br><span class="it">Redeem across it.</span></div>
+</section>
+
+<!-- 9 ENDING -->
+<section class="stage" id="s9" style="background:#fff">
+ <span class="logo" style="position:absolute;top:640px;left:210px;width:660px;color:var(--navy)"></span>
+ <div style="position:absolute;top:930px;left:0;right:0;text-align:center" class="serif"><div style="font-size:64px">Your everyday.</div><div style="font-size:64px" class="it">More rewarding.</div></div>
+ <div style="position:absolute;top:1230px;left:0;right:0;text-align:center"><span class="pill" style="background:var(--navy);color:#fff;font-size:30px;padding:24px 56px;letter-spacing:2px">Join the waitlist · ingida.com/join</span></div>
+ <div style="position:absolute;top:1400px;left:0;right:0;text-align:center" class="kicker">PAY · EARN · EXPERIENCE</div>
+</section>
+
+<script>
+const q=new URLSearchParams(location.search); const n=q.get('scene')||'1';
+document.getElementById('s'+n).classList.add('on');
+// produce grid (drawn, no photos)
+const prod=[['Tomatoes','#C8553D','●'],['Avocado','#859559','◆'],['Teff','#D7CDB8','▲'],['Onions','#B07A8C','●'],['Mango','#E0A43A','◆'],['Coffee','#8A5200','●']];
+const sel=[0,1,4];
+document.getElementById('grid').innerHTML=prod.map((p,i)=>`<div style="height:${i<3?380:380}px;border-radius:36px;background:#fff;border:${sel.includes(i)?'4px solid #112542':'1px solid #e7e1d6'};position:relative;padding:28px;box-shadow:${sel.includes(i)?'0 20px 40px rgba(17,37,66,.15)':'none'}">
+ <div style="width:150px;height:150px;border-radius:50%;background:${p[1]};margin:30px auto 0;opacity:.9"></div>
+ <div style="font-size:32px;font-weight:700;margin-top:34px;text-align:center">${p[0]}</div>
+ <div style="font-size:22px;color:#6B778A;text-align:center">${[20,15,25,10,15,30][i]} pts</div>
+ ${sel.includes(i)?'<div style="position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;background:#112542;color:#fff;display:grid;place-items:center"><svg class="i" width="30" height="30" style="stroke-width:5"><use href="#check"/></svg></div>':''}
+</div>`).join('');
+// transactions
+const tx=[['shop','Fresh Produce','−50 pts','#859559'],['taxi','Rush hour taxi','+10 pts','#977D26'],['dine','Cafe in 4 Kilo','+23 pts','#977D26'],['events','Weekend event','Coming soon','#6B778A']];
+document.getElementById('tx').innerHTML=tx.map(t=>`<div style="display:flex;align-items:center;gap:26px;padding:24px 0;border-bottom:1px solid #eee">
+ <div style="width:80px;height:80px;border-radius:24px;background:#F6F4F0;display:grid;place-items:center;color:#112542"><svg class="i" width="44" height="44"><use href="#${t[0]}"/></svg></div>
+ <div style="flex:1;font-size:32px;font-weight:500">${t[1]}</div><div style="font-size:30px;font-weight:700;color:${t[3]}">${t[2]}</div></div>`).join('');
+// lifestyle cards
+const life=[['explore','Park entry','#859559'],['events','DJ nights','#112542'],['stay','Salon booking','#8A5200']];
+document.getElementById('life').innerHTML=life.map(l=>`<div style="width:280px;height:420px;border-radius:36px;background:${l[2]};color:#fff;padding:30px;position:relative">
+ <svg class="i" width="70" height="70" style="stroke-width:2.4"><use href="#${l[0]}"/></svg>
+ <div class="serif" style="position:absolute;bottom:90px;left:30px;font-size:40px">${l[1]}</div>
+ <div style="position:absolute;bottom:30px;left:30px;font-size:18px;letter-spacing:3px;background:rgba(255,255,255,.18);padding:8px 16px;border-radius:20px">COMING SOON</div></div>`).join('');
+// network
+const net=document.getElementById('net'); const cx=540,cy=620,R=400;
+const nodes=[['dine','Dine'],['stay','Stay'],['shop','Shop'],['explore','Explore'],['events','Events']];
+let h='';
+nodes.forEach((nd,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+ nodes.forEach((m,j)=>{if(j>i){const b=-Math.PI/2+j*2*Math.PI/5;h+=`<line x1="${x}" y1="${y}" x2="${cx+R*Math.cos(b)}" y2="${cy+R*Math.sin(b)}" stroke="#D7CDB8" stroke-width="2"/>`}});
+ h+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#B3A578" stroke-width="3"/>`;});
+nodes.forEach((nd,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+ h+=`<circle cx="${x}" cy="${y}" r="92" fill="#fff" stroke="#112542" stroke-width="3"/><use href="#${nd[0]}" x="${x-40}" y="${y-52}" width="80" height="80" class="i" style="stroke:#112542;stroke-width:3;fill:none"/><text x="${x}" y="${y+150}" text-anchor="middle" font-family="DM" font-weight="700" font-size="32" fill="#112542">${nd[1]}</text>`;});
+h+=`<circle cx="${cx}" cy="${cy}" r="120" fill="#112542"/>`;
+net.innerHTML=h;
+const lg=document.createElement('span');lg.className='logo';lg.style.cssText='position:absolute;top:'+(260+cy-30)+'px;left:'+(cx-95)+'px;width:190px;color:#fff';document.getElementById('s8').appendChild(lg);
+</script>
+</body></html>

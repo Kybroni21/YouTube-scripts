@@ -1,0 +1,13 @@
+{"note":"VO lines with source times (s). Each line is placed on its own scene in the 60 s timeline.",
+ "lines":[
+  {"id":"L01","text":"It starts with an invite.","src":"body.wav","in":0.00,"out":1.54},
+  {"id":"L02","text":"On the way there, even your ride earns points.","src":"body.wav","in":1.93,"out":4.60},
+  {"id":"L03","text":"Running late? Your points are already working.","src":"body.wav","in":4.97,"out":7.62},
+  {"id":"L04","text":"Spend them on fresh produce, right in the app.","src":"body.wav","in":7.93,"out":10.49},
+  {"id":"L05","text":"Your balance, your points, your history. One wallet.","src":"body.wav","in":10.82,"out":14.42},
+  {"id":"L06","text":"Order ahead at the café.","src":"body.wav","in":14.78,"out":16.11},
+  {"id":"L07","text":"And soon, book parks, events and salons too.","src":"body.wav","in":16.43,"out":19.63},
+  {"id":"L08","text":"When the bill comes, scan, pay, and earn.","src":"body.wav","in":19.98,"out":22.96},
+  {"id":"L09","text":"Earn across the network. Redeem across it.","src":"body.wav","in":23.32,"out":26.05},
+  {"id":"L10","text":"Ingida. Your everyday, more rewarding. Join the waitlist at ingida.com/join.","src":"ending.wav","in":0.00,"out":7.28}
+ ]}

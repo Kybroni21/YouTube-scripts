@@ -17,3 +17,11 @@
 {"ts": "2026-11-30T08:15:25+00:00", "action": "feedback", "msg": "no now make it one word", "feedback": "F04"}
 {"ts": "2026-11-30T08:16:13+00:00", "action": "feedback", "msg": "there's a space when you say it say Ingida you're forgetting the I", "feedback": "F05"}
 {"ts": "2026-11-30T08:17:04+00:00", "action": "feedback", "msg": "not inguhda ingida can you pls take out the uh after G", "feedback": "F06"}
+{"ts": "2026-11-30T08:18:08+00:00", "action": "feedback-done", "msg": "F01: L0001"}
+{"ts": "2026-11-30T08:18:08+00:00", "action": "feedback-done", "msg": "F02: L0001"}
+{"ts": "2026-11-30T08:18:08+00:00", "action": "feedback-done", "msg": "F03: L0001"}
+{"ts": "2026-11-30T08:18:08+00:00", "action": "feedback-done", "msg": "F04: L0001"}
+{"ts": "2026-11-30T08:18:08+00:00", "action": "feedback-done", "msg": "F05: L0001"}
+{"ts": "2026-11-30T08:18:09+00:00", "action": "feedback-done", "msg": "F06: L0001"}
+{"ts": "2026-11-30T08:19:07+00:00", "action": "note", "msg": "VO picks: body = take1 0.00-26.20 s (ends after 'Redeem across it.'), ending = ending_final1 ('Ingidda' spelling)", "reason": "user: 'ok its fine let it be' (accepted pronunciation; no take named, defaulted to take 1 / final 1)"}
+{"ts": "2026-11-30T08:22:39+00:00", "action": "note", "msg": "Storyboard v1 built: edit/storyboard/storyboard.html (9 scenes, rendered stills, VO placed on 60 s timeline)", "reason": "script approved, VO picked"}
