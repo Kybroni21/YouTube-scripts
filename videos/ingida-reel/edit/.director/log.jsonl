@@ -12,3 +12,4 @@
 {"ts": "2026-11-30T08:07:35+00:00", "action": "note", "msg": "VO generated: 2 takes Bernadette eleven_v4 (33.1 s / 33.8 s), 942 credits, ElevenLabs flow TEAPc1O0yGUav2yQ5dMK", "reason": "script approved, voice A"}
 {"ts": "2026-11-30T08:08:51+00:00", "action": "feedback", "msg": "nope ingida doesn't sound right instead of ingeeda its ingida like G from Grades", "feedback": "F01"}
 {"ts": "2026-11-30T08:08:51+00:00", "action": "lesson", "msg": "learned L0001: ingida is pronounced in-guh-dah (hard G as in 'grades', short vowel after G), never 'in-GEE-da'. In TTS scripts write it as 'Inguhdah' (and 'inguhdah dot com') and keep the on-screen spelling 'ingida'.", "lesson": "L0001"}
+{"ts": "2026-11-30T08:09:40+00:00", "action": "feedback", "msg": "not ingudhaa in g da", "feedback": "F02"}
