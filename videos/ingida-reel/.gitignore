@@ -21,3 +21,5 @@ final/
 node_modules/
 edit/storyboard/bg*.png
 edit/assets_user/
+edit/ref/**/*.jpg
+edit/ref/**/*.png
