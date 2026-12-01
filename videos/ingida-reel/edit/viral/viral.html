@@ -1,0 +1,205 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Serif;src:url(node_modules/@fontsource/lora/files/lora-latin-400-italic.woff2);font-style:italic}
+@font-face{font-family:Serif;src:url(node_modules/@fontsource/lora/files/lora-latin-400-normal.woff2)}
+:root{--navy:#112542;--ivory:#F6F4F0;--cream:#B3A578;--brass:#977D26;--sage:#859559;--bronze:#8A5200;--sand:#D7CDB8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:DM,sans-serif}
+.sc{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.big{font-weight:900;letter-spacing:-4px;line-height:.95}
+.it{font-family:Serif;font-style:italic;font-weight:400;letter-spacing:-1px}
+.c{position:absolute;left:0;right:0;text-align:center}
+.chip{display:inline-block;padding:22px 44px;border-radius:80px;font-weight:900;font-size:72px;letter-spacing:-1px}
+.num{position:absolute;top:200px;left:480px;width:120px;height:120px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:60px}
+.logo{display:block;background:currentColor;-webkit-mask:url(logo_mask.png) center/contain no-repeat;mask:url(logo_mask.png) center/contain no-repeat;aspect-ratio:2828/952}
+svg.i{stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.safe{position:absolute;left:90px;right:230px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="dine" viewBox="0 0 48 48"><path d="M12 6v14a4 4 0 0 0 8 0V6M16 6v36M32 42V6c-6 2-7 10-7 16h7"/></symbol>
+ <symbol id="stay" viewBox="0 0 48 48"><path d="M6 36V20a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v16M6 30h36M6 36v4M42 36v4M12 22h10v8M26 22h10v8"/></symbol>
+ <symbol id="shop" viewBox="0 0 48 48"><path d="M8 18h32l-4 22H12zM16 18l8-10 8 10M18 26v8M24 26v8M30 26v8"/></symbol>
+ <symbol id="explore" viewBox="0 0 48 48"><path d="M24 44V22M24 22c-8-10-16-6-18 0 6-2 12-2 18 0zM24 22c8-10 16-6 18 0-6-2-12-2-18 0zM24 22c-2-8 2-14 6-16-1 6-3 11-6 16z"/></symbol>
+ <symbol id="events" viewBox="0 0 48 48"><path d="M6 14h36v6a4 4 0 0 0 0 8v6H6v-6a4 4 0 0 0 0-8zM24 16v4M24 24v2M24 30v2"/></symbol>
+ <symbol id="taxi" viewBox="0 0 48 48"><path d="M8 30v-6l5-10h22l5 10v6zM8 30v6h6v-6M34 30v6h6v-6M14 24h20M19 8h10l2 6H17z"/></symbol>
+ <symbol id="check" viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></symbol>
+ <symbol id="arrow" viewBox="0 0 48 48"><path d="M24 6v34M12 28l12 12 12-12"/></symbol>
+</defs></svg>
+
+<!-- 0 HOOK -->
+<section class="sc" id="h" style="background:var(--navy);color:#fff">
+ <div class="c big" style="top:560px;font-size:150px" id="h1">Things in</div>
+ <div class="c big" style="top:720px;font-size:150px" id="h2">Addis that</div>
+ <div class="c big" style="top:880px;font-size:150px" id="h3">pay you</div>
+ <div class="c it" style="top:1010px;font-size:250px;color:var(--cream)" id="h4">back</div>
+ <div class="c" style="top:1360px;color:var(--cream)" id="h5"><svg class="i" width="120" height="120" style="stroke-width:3.4"><use href="#arrow"/></svg></div>
+</section>
+
+<!-- 1 COFFEE -->
+<section class="sc" id="s1" style="background:var(--ivory);color:var(--navy)">
+ <div class="num" style="background:var(--navy);color:#fff">1</div>
+ <div class="c big" style="top:350px;font-size:150px">Your</div>
+ <div class="c it" style="top:490px;font-size:190px">macchiato</div>
+ <div class="c" style="top:760px"><img src="../assets_user/coffee_iphone.png" style="width:560px" id="cup"></div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:var(--navy);color:var(--cream)" id="p1">+2 PTS</span></div>
+</section>
+
+<!-- 2 GROCERIES -->
+<section class="sc" id="s2" style="background:#fff;color:var(--navy)">
+ <div class="num" style="background:var(--sage);color:#fff">2</div>
+ <div class="c big" style="top:350px;font-size:150px">Your</div>
+ <div class="c it" style="top:490px;font-size:190px">groceries</div>
+ <div id="veg" style="position:absolute;top:800px;left:140px;right:140px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px"></div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:var(--sage);color:#fff" id="p2">+12 PTS</span></div>
+</section>
+
+<!-- 3 RIDE -->
+<section class="sc" id="s3" style="background:var(--navy);color:#fff">
+ <div class="num" style="background:var(--cream);color:var(--navy)">3</div>
+ <div class="c big" style="top:350px;font-size:150px">Your</div>
+ <div class="c it" style="top:490px;font-size:190px;color:var(--cream)">ride</div>
+ <div class="c" style="top:760px" id="taxi"><svg class="i" width="460" height="460" style="stroke-width:2"><use href="#taxi"/></svg></div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:var(--cream);color:var(--navy)" id="p3">+10 PTS</span></div>
+</section>
+
+<!-- 4 STAY -->
+<section class="sc" id="s4" style="background:var(--sage);color:#fff">
+ <div class="num" style="background:#fff;color:var(--sage)">4</div>
+ <div class="c big" style="top:350px;font-size:150px">Your weekend</div>
+ <div class="c it" style="top:490px;font-size:190px">getaway</div>
+ <div class="c" style="top:760px" id="bed"><svg class="i" width="460" height="460" style="stroke-width:2"><use href="#stay"/></svg></div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:#fff;color:var(--sage)" id="p4">+40 PTS</span></div>
+</section>
+
+<!-- 5 DINNER -->
+<section class="sc" id="s5" style="background:var(--bronze);color:#fff">
+ <div class="num" style="background:#fff;color:var(--bronze)">5</div>
+ <div class="c big" style="top:350px;font-size:150px">Dinner</div>
+ <div class="c it" style="top:490px;font-size:190px">with friends</div>
+ <div id="bill" style="position:absolute;top:760px;left:290px;width:500px;height:520px;background:#FBFAF6;color:#333;border-radius:6px;padding:40px;box-shadow:0 40px 80px rgba(0,0,0,.3)">
+  <div style="text-align:center;font-family:Serif;font-size:40px">Cafe in 4 Kilo</div>
+  <div style="border-top:3px dashed #ccc;margin:26px 0"></div>
+  <div style="font-size:34px;line-height:1.9">Firfir<span style="float:right">380</span><br>Juice ×2<span style="float:right">300</span><br>Macchiato ×2<span style="float:right">120</span></div>
+  <div style="font-size:46px;font-weight:900;margin-top:14px">Total<span style="float:right">1,150</span></div>
+ </div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:#fff;color:var(--bronze)" id="p5">Split it. All earn.</span></div>
+</section>
+
+<!-- 6 PAYOFF -->
+<section class="sc" id="s6" style="background:var(--navy);color:#fff">
+ <div class="c big" style="top:350px;font-size:150px">It all</div>
+ <div class="c it" style="top:490px;font-size:190px;color:var(--cream)">adds up</div>
+ <div id="card" style="position:absolute;top:800px;left:120px;right:120px;height:520px;border-radius:56px;background:linear-gradient(140deg,#1d3a63,#0b1830);border:2px solid rgba(179,165,120,.5);padding:60px;box-shadow:0 60px 120px rgba(0,0,0,.4)">
+  <span class="logo" style="width:240px;color:#fff"></span>
+  <div style="margin-top:60px;font-size:30px;letter-spacing:6px;color:var(--cream)">YOUR POINTS</div>
+  <div class="big" style="font-size:190px;margin-top:10px"><span id="pts">0</span><span style="font-size:60px;letter-spacing:0;color:var(--cream)"> PTS</span></div>
+ </div>
+ <div id="flyers"></div>
+</section>
+
+<!-- 7 REDEEM -->
+<section class="sc" id="s7" style="background:var(--ivory);color:var(--navy)">
+ <div class="c big" style="top:350px;font-size:150px">Then</div>
+ <div class="c it" style="top:490px;font-size:190px">spend them</div>
+ <div id="red" style="position:absolute;top:800px;left:140px;right:140px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px"></div>
+ <div class="c" style="top:1340px"><span class="chip" style="background:var(--navy);color:#fff" id="p7">Redeemed <span style="color:var(--cream)">−50 PTS</span></span></div>
+</section>
+
+<!-- 8 NETWORK -->
+<section class="sc" id="s8" style="background:#fff;color:var(--navy)">
+ <div class="c big" style="top:350px;font-size:150px">All over</div>
+ <div class="c it" style="top:490px;font-size:190px">the city</div>
+ <div id="ring" style="position:absolute;top:760px;left:0;right:0;height:640px"></div>
+</section>
+
+<!-- 9 CTA -->
+<section class="sc" id="s9" style="background:var(--navy);color:#fff">
+ <span class="logo" id="lg" style="position:absolute;top:560px;left:190px;width:700px;color:#fff"></span>
+ <div class="c it" style="top:880px;font-size:90px;color:var(--cream)" id="tag">Your everyday, more rewarding.</div>
+ <div class="c" style="top:1120px" id="cta"><span class="chip" style="background:var(--cream);color:var(--navy);font-size:64px">Join the waitlist</span></div>
+ <div class="c" style="top:1290px;font-size:46px;letter-spacing:8px;font-weight:700" id="bio">LINK IN BIO</div>
+</section>
+
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lin=(t,a,b)=>clamp((t-a)/(b-a));
+const eOut=x=>1-Math.pow(1-x,3), eIn=x=>x*x*x, eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const spring=x=>{if(x<=0)return 0;if(x>=1)return 1;const z=.62,w=16;return 1-Math.exp(-z*w*x)*Math.cos(w*Math.sqrt(1-z*z)*x)}; // punchy, ~8 % overshoot (viral pace)
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const set=(el,o)=>{if(el)for(const k in o)el.style[k]=o[k]};
+function pop(el,t,t0,d=.4,from=.3){if(!el)return;const k=spring(lin(t,t0,t0+d));set(el,{opacity:clamp(lin(t,t0,t0+.08)),transform:`scale(${from+(1-from)*k})`,display:'inline-block'})}
+function slam(el,t,t0,d=.35,dy=120){if(!el)return;const k=spring(lin(t,t0,t0+d));set(el,{opacity:clamp(lin(t,t0,t0+.06)),transform:`translateY(${(1-k)*dy}px) scale(${1.25-.25*k})`})}
+
+// produce tiles
+const veg=[['#C8553D'],['#859559'],['#E0A43A'],['#B07A8C'],['#8A5200'],['#D7CDB8']];
+document.getElementById('veg').innerHTML=veg.map(v=>`<div style="height:220px;border-radius:40px;background:#F6F4F0;display:grid;place-items:center"><div style="width:130px;height:130px;border-radius:50%;background:${v[0]}"></div></div>`).join('');
+document.getElementById('red').innerHTML=veg.map((v,i)=>`<div style="position:relative;height:220px;border-radius:40px;background:#fff;border:${[0,1,2].includes(i)?'5px solid #112542':'2px solid #e7e1d6'};display:grid;place-items:center"><div style="width:130px;height:130px;border-radius:50%;background:${v[0]}"></div>${[0,1,2].includes(i)?'<div class="tk" style="position:absolute;top:14px;right:14px;width:60px;height:60px;border-radius:50%;background:#112542;color:#fff;display:grid;place-items:center"><svg class="i" width="38" height="38" style="stroke-width:5"><use href="#check"/></svg></div>':''}</div>`).join('');
+// network ring
+const nodes=['dine','stay','shop','explore','events'];
+let rh='<svg width="1080" height="640" style="position:absolute;inset:0">';
+nodes.forEach((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/5,x=540+250*Math.cos(a),y=320+250*Math.sin(a);rh+=`<line class="ln" x1="540" y1="320" x2="${x}" y2="${y}" stroke="#B3A578" stroke-width="5"/>`});
+rh+='</svg><div style="position:absolute;left:430px;top:210px;width:220px;height:220px;border-radius:50%;background:#112542;display:grid;place-items:center" id="hub"><span class="logo" style="width:170px;color:#fff"></span></div>';
+nodes.forEach((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/5,x=540+250*Math.cos(a),y=320+250*Math.sin(a);rh+=`<div class="nd" style="position:absolute;left:${x-80}px;top:${y-80}px;width:160px;height:160px;border-radius:50%;background:#fff;border:4px solid #112542;display:grid;place-items:center;color:#112542"><svg class="i" width="90" height="90"><use href="#${n}"/></svg></div>`});
+document.getElementById('ring').innerHTML=rh;
+// flying point chips into the card
+const fl=['+2','+12','+10','+40','+23','+48','+25'];
+document.getElementById('flyers').innerHTML=fl.map(f=>`<span class="chip fly" style="position:absolute;font-size:56px;padding:16px 34px;background:var(--cream);color:var(--navy)">${f}</span>`).join('');
+
+// scene windows [in, out, direction of travel] -- cuts sit on the 0.5 s beat grid (120 BPM)
+const SC=[['h',0,1.5],['s1',1.5,2.5],['s2',2.5,3.5],['s3',3.5,4.5],['s4',4.5,5.5],['s5',5.5,6.5],['s6',6.5,8.5],['s7',8.5,10.5],['s8',10.5,12.0],['s9',12.0,15.0]];
+const DIR=[[1,0],[0,1],[1,0],[0,1],[1,0],[0,1],[1,0],[0,1],[1,0],[0,1]]; // whip direction for the cut INTO each scene
+const WH=.12; // whip half-length (s)
+
+window.render=function(t){
+ SC.forEach(([id,a,b],i)=>{
+  const el=document.getElementById(id);
+  const vis=t>=a-WH&&t<b+WH; el.style.visibility=vis?'visible':'hidden'; el.style.zIndex=i;
+  // whip in: arrive at full speed, settle
+  const din=DIR[i], dout=DIR[i+1]||[0,1];
+  let x=0,y=0,sc=1+.04*lin(t,a,b);   // slow push all scene long, never still
+  if(i>0&&t<a+WH){const k=eOut(lin(t,a-WH,a+WH));x+=din[0]*(1-k)*1080;y+=din[1]*(1-k)*1920}
+  if(t>b-WH&&i<SC.length-1){const k=eIn(lin(t,b-WH,b+WH));x-=dout[0]*k*1080;y-=dout[1]*k*1920}
+  set(el,{transform:`translate(${x}px,${y}px) scale(${sc})`});
+ });
+ // HOOK (already moving at frame 0)
+ slam($('#h1'),t,-.05,.35);slam($('#h2'),t,.2,.35);slam($('#h3'),t,.45,.35);
+ const k4=spring(lin(t,.7,1.1));set($('#h4'),{opacity:lin(t,.7,.76),transform:`scale(${1.6-.6*k4}) rotate(${(1-k4)*-8}deg)`});
+ set($('#h5'),{opacity:lin(t,1.0,1.1),transform:`translateY(${Math.sin(t*12.57)*18}px)`});
+ // list items: number, word, hero, points chip on the off-beat
+ [['s1','#cup',1.5],['s2','#veg',2.5],['s3','#taxi',3.5],['s4','#bed',4.5],['s5','#bill',5.5]].forEach(([id,hero,a],i)=>{
+  const s=document.getElementById(id);
+  slam(s.querySelector('.big'),t,a-.02,.3,80); slam(s.querySelector('.it'),t,a+.08,.3,80);
+  pop(s.querySelector('.num'),t,a,.3,.2);
+  const h=document.querySelector(hero), k=spring(lin(t,a+.05,a+.45));
+  set(h,{transform:`translateY(${(1-k)*300}px) rotate(${(1-k)*(i%2?10:-10)}deg) scale(${.7+.3*k+.03*lin(t,a+.45,a+1)})`,opacity:lin(t,a+.05,a+.12)});
+  pop(document.getElementById('p'+(i+1)),t,a+.5,.35,.2);
+ });
+ // PAYOFF: chips fly into the card, counter rolls
+ $$('.fly').forEach((el,i)=>{const t0=6.6+i*.11,k=eIn(lin(t,t0,t0+.4));const sx=[100,760,60,820,300,620,180][i],sy=[1500,1550,1700,1680,1800,1760,1400][i];
+  set(el,{left:(sx+(420-sx)*k)+'px',top:(sy+(1000-sy)*k)+'px',opacity:t<t0?0:(k<1?1:0),transform:`scale(${1-.5*k})`})});
+ const ck=spring(lin(t,6.5,6.9)); set($('#card'),{transform:`translateY(${(1-ck)*400}px) scale(${.85+.15*ck+(t>7.4&&t<8.4?.02*Math.sin((t-7.4)*25)*Math.exp(-(t-7.4)*4):0)})`});
+ $('#pts').textContent=Math.round(1200*eOut(lin(t,6.7,7.9))).toLocaleString('en-US');
+ slam($('#s6 .big'),t,6.5,.3,80);slam($('#s6 .it'),t,6.6,.3,80);
+ // REDEEM
+ slam($('#s7 .big'),t,8.5,.3,80);slam($('#s7 .it'),t,8.6,.3,80);
+ $$('#red > div').forEach((el,i)=>pop(el,t,8.6+i*.05,.35,.5));
+ $$('#red .tk').forEach((el,i)=>pop(el,t,9.0+i*.25,.3,.1));
+ pop($('#p7'),t,9.8,.35,.2);
+ // NETWORK
+ slam($('#s8 .big'),t,10.5,.3,80);slam($('#s8 .it'),t,10.6,.3,80);
+ pop($('#hub'),t,10.55,.35,.2);
+ $$('.nd').forEach((el,i)=>pop(el,t,10.7+i*.08,.35,.2));
+ $$('.ln').forEach((el,i)=>{el.style.opacity=lin(t,10.75+i*.08,10.95+i*.08)});
+ set($('#ring'),{transform:`rotate(${(t-10.5)*6}deg)`});
+ // CTA (pulse on the beat), then loop back toward the hook
+ const lk=spring(lin(t,12.0,12.5)); set($('#lg'),{opacity:lin(t,12,12.08),transform:`scale(${1.4-.4*lk})`});
+ slam($('#tag'),t,12.5,.35,60); slam($('#cta'),t,13.0,.35,60); slam($('#bio'),t,13.2,.35,40);
+ if(t>13.4){const ph=(t-13.5)%.5,b=Math.exp(-ph*10);set($('#cta'),{transform:`scale(${1+.06*b})`})}
+ // last 0.12 s: whip back into the hook so the loop is seamless
+ if(t>14.88){const k=eIn(lin(t,14.88,15.0));set($('#s9'),{transform:`translate(0,${-k*1920}px)`});const h=$('#h');h.style.visibility='visible';h.style.zIndex=20;set(h,{transform:`translate(0,${(1-k)*1920}px)`})}
+};
+</script>
+</body></html>
